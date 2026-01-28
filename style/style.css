@@ -1,0 +1,307 @@
+
+*{
+    text-align: center;
+    padding: 0;
+}
+body {
+    font-family: "Almarai", sans-serif;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    background-color: #fafafa;
+    color: rgb(86, 82, 82);
+}
+nav.navbar{
+    background-color: transparent !important;
+    backdrop-filter: blur(10px); /* اختياري يعطي تأثير زجاجي */
+}
+nav.navbar .btn-bar{
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    
+}
+nav.navbar .navbar-brand {
+    color: #fff;
+}
+nav.navbar .navbar-nav li a.nav-link{
+    color: #fff;
+    font-size: 18px;
+    padding: 8px;
+    margin: 8px;
+    transition: 0.3s;
+}
+nav.navbar .navbar-nav li a.nav-link:hover,
+nav.navbar .navbar-nav li a.nav-link.active{
+    color: #59adc6;
+    background-color: #fff;
+    transform: scale(1.05);
+    border-radius: 5px;
+}
+nav.navbar.noTransparent {
+    background-color: #fff !important;
+    border-bottom: 1px solid #eee;
+}
+
+nav.navbar.noTransparent .navbar-nav li a.nav-link {
+    color: #59adc6;
+}
+
+nav.navbar.noTransparent .navbar-nav li a.nav-link:hover,
+nav.navbar.noTransparent .navbar-nav li a.nav-link.active {
+    color: #fff;
+    background-color: #59adc6;
+    border-radius: 5px;
+}
+header.header {
+    background-image: url(../image/picture-2.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+}
+header.header .overlay{
+    background-color: #7ca8c4e6;
+    color: #fff;
+    padding: 40px 40px;   
+    border-radius: 2px;
+    transform: translateY(30%);
+}
+header.header ul {
+    font-size: 45px;
+}
+header.header ul li a{
+    color: #fff;
+    padding: 5px;
+
+}
+.header h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    position: relative;
+}
+.header h3::after {
+    content: "";
+    display: block;
+    width: 200px;
+    height: 3px;
+    background-color: rgb(38, 66, 117);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+.header p {
+    line-height: 1.8;
+    font-weight: 600;
+}
+section.licence {
+    padding: 200px 0 80px;
+    background-color: #fbfbff;
+}
+
+section.licence .licence-title {
+    padding-bottom: 30px;
+    position: relative;
+}
+
+section.licence .licence-title h2 {
+    font-size: 30px;
+    line-height: 50px;
+    color: #59adc6;
+}
+
+section.licence .licence-title h2::after {
+    content: "";
+    width: 100px;
+    height: 2px;
+    background-color: #59adc6;
+    position: absolute;
+    bottom: 0;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+section.licence .licence-title h2 i {
+    display: block;
+}
+
+section.licence div.timeline {
+    padding-right: 0;
+    padding-top: 45px;
+    display: flex;
+}
+
+section.licence div.timeline  .timebox {
+    background-color: #fff;
+    border: 2px solid #f4f4f5;
+    padding: 20px 25px;
+    width: 48%;
+    margin: 20px;
+}
+
+section.licence div.timeline  .timebox h4 {
+    font-size: 18px;
+    line-height: 30px;
+    color: #555;
+}
+
+section.licence div.timeline  .timebox h4 span {
+    color: #fff;
+    background-color: #59adc6;
+    padding: 0 5px;
+    margin-left: 25px;
+}
+
+section.licence div.timeline  .timebox p {
+    font-size: 15px;
+    line-height: 22px;
+    color: #535353;
+    font-weight: 600;
+}
+
+section.licence div.timeline:nth-child(even) .timebox h4 span {
+    float: left;
+    margin-left: 0;
+    margin-right: 25px;
+}
+section.statistics {
+    background-image: url(../image/picture-3.jpg);
+    background-position: center;
+    background-size: cover;
+}
+section.statistics .overlay {
+    background-color:  #7ca8c4e6;
+    padding: 150px 0;
+}
+
+section.statistics .overlay .stat p {
+    font-size: 24px;
+    line-height: 30px;
+    color: #fff;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+section.statistics .overlay .stat .circle canvas {
+    background-color: #eef6ff;
+    padding: 10px;
+    border-radius: 50%;
+    
+}
+
+section.statistics .overlay .stat .circle {
+    position: relative;
+}
+
+section.statistics .overlay .stat .circle span {
+    position: absolute;
+    color: #23578bff;
+    font-size: 24px;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%, -50%);
+}
+footer.contact-me{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #23578bff;
+}
+footer.contact-me h5{
+    color: #fff;
+    font-size: 30px;
+    font-weight: 600;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+footer.contact-me h5::after{
+    content: "";
+    background-color: #fff;
+    width: 150px;
+    height: 2px;
+    display: block;
+    margin: 10px auto 10px;
+}
+footer.contact-me .container div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.btn-contact{
+    color: #fff;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    justify-content: center;
+    text-decoration: none;
+}
+.btn-contact:hover{
+    transform: scale(1.09);
+    color: #fff;
+}
+i{
+    font-size: 20px;
+    padding: 5px;
+    margin-left: 5px;
+}
+
+@media (max-width: 992px) {
+    header.header .overlay {
+        transform: translateY(15%);
+    }
+    
+    section.statistics .overlay div.row div {
+        margin: 10px;
+    }
+    
+    section.statistics .overlay .stat .circle span {
+        left: 10%;
+    }
+    section.statistics .overlay div.row div:nth-child(8) .stat p{
+        font-size: 20px;
+    }
+
+    section.statistics .overlay div.row div{
+        justify-items: center;
+    }
+}
+ 
+@media (max-width: 768px) {
+
+    header.header .overlay {
+        transform: translateY(10%);
+    }
+
+    section.licence div.timeline {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section.licence div.timeline .timebox {
+        width: 98%;
+    }
+
+    section.statistics .overlay div.row div {
+        margin: 0px;
+    }
+
+    section.statistics .overlay .stat p{
+        margin: 10px 0 25px 0;
+    }
+
+    section.statistics .overlay div.row div:nth-child(8) .stat p{
+        font-size: 20px;
+    }
+
+    section.statistics .overlay .stat .circle span {
+        left: 12%;
+    }
+
+    footer.contact-me .container div{
+        flex-direction: column;
+    }
+}
